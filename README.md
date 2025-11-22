@@ -75,5 +75,5 @@ Examples include:
 
 ## 📧 Author
 
-Developed by: *Your Name*  
+Developed by: Babu P
 Purpose: Cognizant Application – SQL Solution Submission
